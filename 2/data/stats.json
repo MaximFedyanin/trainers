@@ -1,0 +1,498 @@
+{
+  "isosceles-vertex": {
+    "attempts": 8,
+    "correct": 8,
+    "views": 0,
+    "answered": 8,
+    "emaSeconds": 10.210184353382399,
+    "correctTimeSeconds": 10.210184353382399
+  },
+  "right-triangle-leg": {
+    "attempts": 16,
+    "correct": 16,
+    "views": 0,
+    "answered": 16,
+    "emaSeconds": 13.757825503242415,
+    "correctTimeSeconds": 13.757825503242415
+  },
+  "adjacent-ratio": {
+    "attempts": 17,
+    "correct": 16,
+    "views": 1,
+    "answered": 16,
+    "emaSeconds": 5.538845051287815,
+    "correctTimeSeconds": 5.538845051287815
+  },
+  "parallelogram-acute": {
+    "attempts": 9,
+    "correct": 7,
+    "views": 1,
+    "answered": 8,
+    "emaSeconds": 5.1887555313664,
+    "correctTimeSeconds": 5.1887555313664
+  },
+  "circle-radius": {
+    "attempts": 5,
+    "correct": 5,
+    "views": 0,
+    "answered": 5,
+    "emaSeconds": 20.206517759999997,
+    "correctTimeSeconds": 20.206517759999997
+  },
+  "quadrilateral-angle": {
+    "attempts": 4,
+    "correct": 3,
+    "views": 0,
+    "answered": 4,
+    "emaSeconds": 104.28518399999999,
+    "correctTimeSeconds": 104.28518399999999
+  },
+  "triangle-third-angle": {
+    "attempts": 7,
+    "correct": 6,
+    "views": 1,
+    "answered": 6,
+    "emaSeconds": 69.20562094080002,
+    "correctTimeSeconds": 69.20562094080002
+  },
+  "rhombus-area": {
+    "attempts": 5,
+    "correct": 5,
+    "views": 0,
+    "answered": 5,
+    "emaSeconds": 73.30662144,
+    "correctTimeSeconds": 73.30662144
+  },
+  "rectangle-side": {
+    "attempts": 5,
+    "correct": 5,
+    "views": 0,
+    "answered": 5,
+    "emaSeconds": 8.347904,
+    "correctTimeSeconds": 8.347904
+  },
+  "midline-perimeter": {
+    "attempts": 5,
+    "correct": 5,
+    "views": 0,
+    "answered": 5,
+    "emaSeconds": 9.4604928,
+    "correctTimeSeconds": 9.4604928
+  },
+  "trapezoid-area": {
+    "attempts": 5,
+    "correct": 3,
+    "views": 0,
+    "answered": 4,
+    "emaSeconds": 32.535872,
+    "correctTimeSeconds": 32.535872
+  },
+  "equilateral-side": {
+    "attempts": 4,
+    "correct": 3,
+    "views": 0,
+    "answered": 3,
+    "emaSeconds": 7.131200000000001,
+    "correctTimeSeconds": 7.131200000000001
+  },
+  "file-task-001": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 17,
+    "correctTimeSeconds": 17
+  },
+  "file-task-002": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 12,
+    "correctTimeSeconds": 12
+  },
+  "file-task-003": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 11,
+    "correctTimeSeconds": 11
+  },
+  "file-task-004": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 25,
+    "correctTimeSeconds": null
+  },
+  "file-task-005": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 30,
+    "correctTimeSeconds": null
+  },
+  "file-task-006": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 31,
+    "correctTimeSeconds": 31
+  },
+  "file-task-007": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 10,
+    "correctTimeSeconds": 10
+  },
+  "file-task-008": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 6,
+    "correctTimeSeconds": 6
+  },
+  "file-task-009": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 2452,
+    "correctTimeSeconds": 2452
+  },
+  "file-task-010": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 34,
+    "correctTimeSeconds": 34
+  },
+  "file-task-011": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 121,
+    "correctTimeSeconds": 121
+  },
+  "file-task-012": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 14,
+    "correctTimeSeconds": 14
+  },
+  "file-task-013": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 55,
+    "correctTimeSeconds": null
+  },
+  "file-task-014": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 15,
+    "correctTimeSeconds": 15
+  },
+  "file-task-015": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-016": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 15,
+    "correctTimeSeconds": 15
+  },
+  "file-task-017": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 12,
+    "correctTimeSeconds": 12
+  },
+  "file-task-018": {
+    "attempts": 2,
+    "correct": 1,
+    "views": 0,
+    "answered": 2,
+    "emaSeconds": 19.84,
+    "correctTimeSeconds": 19.84
+  },
+  "file-task-019": {
+    "attempts": 2,
+    "correct": 1,
+    "views": 0,
+    "answered": 2,
+    "emaSeconds": 19.96,
+    "correctTimeSeconds": 19.96
+  },
+  "file-task-020": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 1077,
+    "correctTimeSeconds": 1077
+  },
+  "file-task-021": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 22,
+    "correctTimeSeconds": 22
+  },
+  "file-task-022": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 649,
+    "correctTimeSeconds": 649
+  },
+  "file-task-024": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 138,
+    "correctTimeSeconds": 138
+  },
+  "file-task-023": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 14,
+    "correctTimeSeconds": 14
+  },
+  "file-task-025": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-026": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 7,
+    "correctTimeSeconds": 7
+  },
+  "file-task-027": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 7,
+    "correctTimeSeconds": 7
+  },
+  "file-task-028": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 4,
+    "correctTimeSeconds": 4
+  },
+  "file-task-029": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 29,
+    "correctTimeSeconds": 29
+  },
+  "file-task-030": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 1,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-031": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-032": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 13,
+    "correctTimeSeconds": 13
+  },
+  "file-task-033": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 6,
+    "correctTimeSeconds": 6
+  },
+  "file-task-034": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 29,
+    "correctTimeSeconds": 29
+  },
+  "file-task-035": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 1,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-036": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 1,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  },
+  "file-task-037": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 31,
+    "correctTimeSeconds": 31
+  },
+  "file-task-038": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 18,
+    "correctTimeSeconds": 18
+  },
+  "file-task-039": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 13,
+    "correctTimeSeconds": 13
+  },
+  "file-task-040": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 22,
+    "correctTimeSeconds": null
+  },
+  "file-task-041": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 8,
+    "correctTimeSeconds": 8
+  },
+  "file-task-042": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 6,
+    "correctTimeSeconds": 6
+  },
+  "file-task-043": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 14,
+    "correctTimeSeconds": 14
+  },
+  "file-task-044": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 6,
+    "correctTimeSeconds": 6
+  },
+  "file-task-045": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 7,
+    "correctTimeSeconds": 7
+  },
+  "file-task-046": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 75,
+    "correctTimeSeconds": null
+  },
+  "file-task-047": {
+    "attempts": 4,
+    "correct": 4,
+    "views": 0,
+    "answered": 4,
+    "emaSeconds": 11.516863999999998,
+    "correctTimeSeconds": 9.25
+  },
+  "grade-8-task-052": {
+    "attempts": 3,
+    "correct": 3,
+    "views": 0,
+    "answered": 3,
+    "emaSeconds": 7.873600000000001,
+    "correctTimeSeconds": 7.666666666666667
+  },
+  "file-task-048": {
+    "attempts": 1,
+    "correct": 1,
+    "views": 0,
+    "answered": 1,
+    "emaSeconds": 24,
+    "correctTimeSeconds": 24
+  },
+  "file-task-049": {
+    "attempts": 1,
+    "correct": 0,
+    "views": 0,
+    "answered": 0,
+    "emaSeconds": null,
+    "correctTimeSeconds": null
+  }
+}

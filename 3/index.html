@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Исторический тренажер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="atlas">
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Онлайн-тренажер</p>
+        <h1>Историческое событие</h1>
+      </div>
+      <div class="topbar-actions" aria-label="Действия тренажера">
+        <div class="stat-pill" id="statsPill">0 попыток</div>
+        <button class="icon-button" id="backgroundButton" type="button" title="Сменить фон" aria-label="Сменить фон">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="trainer-panel" aria-labelledby="eventTitle">
+        <div class="event-head">
+          <div>
+            <p class="event-counter" id="eventCounter">Событие</p>
+            <h2 id="eventTitle"></h2>
+          </div>
+          <div class="event-date" id="eventDate" aria-label="Дата события"></div>
+        </div>
+
+        <form class="answer-grid" id="answerForm">
+          <div class="answer-row" id="yearRow">
+            <label for="yearInput" id="yearLabel">Годы</label>
+            <div class="input-with-button">
+              <input id="yearInput" name="years" autocomplete="off" placeholder="год, диапазон или список">
+              <button class="ghost-button" id="hintYear" type="button">подсмотреть</button>
+            </div>
+            <p class="field-status" id="yearStatus" aria-live="polite"></p>
+          </div>
+
+          <div class="answer-row required">
+            <label for="centuryInput">Век <span aria-hidden="true">*</span></label>
+            <div class="input-with-button">
+              <input id="centuryInput" name="century" autocomplete="off" placeholder="например: IX или 9">
+              <button class="ghost-button" id="hintCentury" type="button">подсмотреть</button>
+            </div>
+            <p class="field-status" id="centuryStatus" aria-live="polite"></p>
+          </div>
+
+          <div class="answer-row">
+            <label for="figureInput">Исторический деятель</label>
+            <div class="input-with-button">
+              <input id="figureInput" name="figure" autocomplete="off" placeholder="центральная фигура события">
+              <button class="ghost-button" id="hintFigure" type="button">подсмотреть</button>
+            </div>
+            <div class="field-footer">
+              <p class="field-status" id="figureStatus" aria-live="polite"></p>
+              <button class="micro-button" id="togglePeople" type="button">деятели</button>
+            </div>
+            <div class="people-panel" id="peoplePanel" hidden></div>
+          </div>
+
+          <div class="form-actions">
+            <button class="primary-button" id="checkAnswer" type="submit">Проверить</button>
+            <button class="secondary-button" id="nextEvent" type="button">Следующее</button>
+            <button class="secondary-button" id="randomEvent" type="button">Случайное</button>
+          </div>
+        </form>
+
+        <div class="feedback-panel" id="feedbackPanel" hidden></div>
+      </section>
+
+      <aside class="side-panel" aria-label="Повторение">
+        <section class="study-section">
+          <div class="section-head">
+            <h2>Неотвеченные</h2>
+            <button class="micro-button" id="clearUnanswered" type="button">очистить</button>
+          </div>
+          <ul class="study-list" id="unansweredList"></ul>
+        </section>
+
+        <section class="study-section">
+          <div class="section-head">
+            <h2>Нужно повторить</h2>
+            <button class="micro-button" id="clearReview" type="button">очистить</button>
+          </div>
+          <ul class="study-list" id="reviewList"></ul>
+        </section>
+
+        <section class="study-section compact">
+          <div class="section-head">
+            <h2>Видеоразборы</h2>
+          </div>
+          <button class="video-button" id="videoButton" type="button">
+            Открыть видеоразбор задания
+          </button>
+        </section>
+      </aside>
+
+      <section class="reference-panel" id="referencePanel" aria-labelledby="referenceTitle" hidden>
+        <div class="reference-summary">
+          <div>
+            <p class="eyebrow">Справка</p>
+            <h2 id="referenceTitle"></h2>
+            <p id="referenceText"></p>
+            <div class="chip-row" id="referencePeople"></div>
+          </div>
+          <div class="map-box">
+            <div class="section-head">
+              <h3 id="mapTitle">Карта</h3>
+              <a id="mapLink" href="#" target="_blank" rel="noreferrer">Открыть</a>
+            </div>
+            <iframe id="mapFrame" title="Фрагмент карты события" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="reference-grid">
+          <section class="carousel-section" aria-labelledby="illustrationTitle">
+            <div class="section-head">
+              <h3 id="illustrationTitle">Иллюстрации</h3>
+              <div class="carousel-actions">
+                <button class="icon-button small" id="prevImage" type="button" aria-label="Предыдущая иллюстрация">‹</button>
+                <span id="imageCounter"></span>
+                <button class="icon-button small" id="nextImage" type="button" aria-label="Следующая иллюстрация">›</button>
+              </div>
+            </div>
+            <div class="carousel-track" id="imageTrack"></div>
+          </section>
+
+          <section class="carousel-section" aria-labelledby="factTitle">
+            <div class="section-head">
+              <h3 id="factTitle">Факты</h3>
+              <div class="carousel-actions">
+                <button class="icon-button small" id="prevFact" type="button" aria-label="Предыдущий факт">‹</button>
+                <span id="factCounter"></span>
+                <button class="icon-button small" id="nextFact" type="button" aria-label="Следующий факт">›</button>
+              </div>
+            </div>
+            <div class="fact-card" id="factCard"></div>
+            <div class="questions-box" id="questionsBox"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="video-dialog" id="videoDialog">
+    <div class="dialog-head">
+      <h2 id="videoTitle">Видеоразбор</h2>
+      <button class="icon-button small" id="closeVideo" type="button" aria-label="Закрыть">×</button>
+    </div>
+    <div class="video-frame" id="videoFrame"></div>
+    <p id="videoMessage"></p>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

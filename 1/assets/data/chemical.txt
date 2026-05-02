@@ -1,0 +1,1499 @@
+1
+2H₂ + O₂ → 2H₂O
+H₂ + Cl₂ → 2HCl
+CuO + H₂ → Cu + H₂O
+
+2
+C + O₂ → CO₂
+4Na + O₂ → 2Na₂O
+2SO₂ + O₂ ⇌ 2SO₃
+
+3
+N₂ + 3H₂ ⇌ 2NH₃
+N₂ + O₂ → 2NO
+3Mg + N₂ → Mg₃N₂
+
+4
+F₂ + H₂ → 2HF
+2F₂ + 2H₂O → 4HF + O₂
+F₂ + 2NaCl → 2NaF + Cl₂
+
+5
+Cl₂ + H₂ → 2HCl
+Cl₂ + 2NaOH → NaCl + NaClO + H₂O
+Cl₂ + 2KBr → 2KCl + Br₂
+
+6
+Br₂ + H₂ → 2HBr
+Br₂ + 2NaOH → NaBr + NaBrO + H₂O
+Br₂ + H₂O ⇌ HBr + HBrO
+
+7
+I₂ + H₂ ⇌ 2HI
+I₂ + 2NaOH → NaI + NaIO + H₂O
+5I₂ + 6H₂O + 2HNO₃ → 10HIO₃ + 2NO
+
+8
+2O₃ → 3O₂
+O₃ + 2KI + H₂O → I₂ + 2KOH + O₂
+O₃ + PbS → PbSO₄
+
+9
+P₄ + 5O₂ → P₄O₁₀
+P₄ + 3Ca → Ca₃P₂
+P₄ + 3NaOH + 3H₂O → PH₃ + 3NaH₂PO₂
+
+10
+S + O₂ → SO₂
+S + H₂ → H₂S
+3S + 6KOH → 2K₂S + K₂SO₃ + 3H₂O
+
+11
+C + O₂ → CO₂
+C + 2H₂SO₄(конц.) → CO₂ + 2SO₂ + 2H₂O
+C + 2S → CS₂
+
+12
+Si + O₂ → SiO₂
+Si + 2NaOH + H₂O → Na₂SiO₃ + 2H₂↑
+Si + 2F₂ → SiF₄
+
+13
+2Na + 2H₂O → 2NaOH + H₂↑
+2Na + Cl₂ → 2NaCl
+4Na + O₂ → 2Na₂O
+
+14
+2K + 2H₂O → 2KOH + H₂↑
+2K + Br₂ → 2KBr
+4K + O₂ → 2K₂O
+
+15
+2Li + 2H₂O → 2LiOH + H₂↑
+4Li + O₂ → 2Li₂O
+6Li + N₂ → 2Li₃N
+
+16
+Mg + 2HCl → MgCl₂ + H₂↑
+2Mg + O₂ → 2MgO
+Mg + 2H₂O(гор.) → Mg(OH)₂ + H₂↑
+
+17
+Ca + 2H₂O → Ca(OH)₂ + H₂↑
+Ca + Cl₂ → CaCl₂
+2Ca + O₂ → 2CaO
+
+18
+Ba + 2H₂O → Ba(OH)₂ + H₂↑
+Ba + O₂ → BaO₂
+Ba + S → BaS
+
+19
+2Al + 3Cl₂ → 2AlCl₃
+2Al + Fe₂O₃ → Al₂O₃ + 2Fe
+2Al + 2NaOH + 6H₂O → 2NaAl(OH)₄ + 3H₂↑
+
+20
+Fe + 2HCl → FeCl₂ + H₂↑
+3Fe + 2O₂ → Fe₃O₄
+Fe + CuSO₄ → FeSO₄ + Cu
+
+21
+Cu + 2H₂SO₄(конц.) → CuSO₄ + SO₂↑ + 2H₂O
+2Cu + O₂ → 2CuO
+Cu + 2AgNO₃ → Cu(NO₃)₂ + 2Ag
+
+22
+Zn + 2HCl → ZnCl₂ + H₂↑
+2Zn + O₂ → 2ZnO
+Zn + 2NaOH + 2H₂O → Na₂Zn(OH)₄ + H₂↑
+
+23
+Pb + 2HCl → PbCl₂ + H₂↑
+2Pb + O₂ → 2PbO
+Pb + 2HNO₃(разб.) → Pb(NO₃)₂ + NO↑ + 2H₂O
+
+24
+Sn + 2HCl → SnCl₂ + H₂↑
+Sn + O₂ → SnO₂
+Sn + 2NaOH + H₂O → Na₂SnO₃ + 2H₂↑
+
+25
+2Ag + 2HNO₃(конц.) → 2AgNO₃ + NO₂↑ + H₂O
+2Ag + S → Ag₂S
+4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O
+
+26
+Au + 4HCl + HNO₃ → HAuCl₄ + NO↑ + 2H₂O
+2Au + 3Cl₂ → 2AuCl₃
+Au + 2KCN + ½O₂ + H₂O → KAu(CN)₂ + 2KOH
+
+27
+Hg + S → HgS
+2Hg + O₂ → 2HgO
+Hg + 4HNO₃(конц.) → Hg(NO₃)₂ + 2NO₂↑ + 2H₂O
+
+28
+Ni + 2HCl → NiCl₂ + H₂↑
+2Ni + O₂ → 2NiO
+Ni + 4CO → Ni(CO)₄
+
+29
+Co + 2HCl → CoCl₂ + H₂↑
+2Co + 3Cl₂ → 2CoCl₃
+Co + O₂ → CoO
+
+30
+2Cr + 3Cl₂ → 2CrCl₃
+4Cr + 3O₂ → 2Cr₂O₃
+Cr + 2HCl → CrCl₂ + H₂↑
+
+31
+2Na + 2H₂O → 2NaOH + H₂↑
+CaO + H₂O → Ca(OH)₂
+SO₃ + H₂O → H₂SO₄
+
+32
+CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O
+CO₂ + H₂O ⇌ H₂CO₃
+CO₂ + C → 2CO
+
+33
+2CO + O₂ → 2CO₂
+CO + CuO → Cu + CO₂
+CO + Cl₂ → COCl₂
+
+34
+SO₂ + H₂O ⇌ H₂SO₃
+SO₂ + 2NaOH → Na₂SO₃ + H₂O
+SO₂ + Cl₂ → SO₂Cl₂
+
+35
+SO₃ + H₂O → H₂SO₄
+SO₃ + 2NaOH → Na₂SO₄ + H₂O
+SO₃ + CaO → CaSO₄
+
+36
+2NO + O₂ → 2NO₂
+2NO + 2H₂ → N₂ + 2H₂O
+2NO + Cl₂ → 2NOCl
+
+37
+3NO₂ + H₂O → 2HNO₃ + NO
+2NO₂ ⇌ N₂O₄
+4NO₂ + O₂ + 2H₂O → 4HNO₃
+
+38
+2N₂O → 2N₂ + O₂
+N₂O + 2H₂ → N₂ + 2H₂O
+N₂O + NaNH₂ → NaN₃ + H₂O
+
+39
+N₂O₅ + H₂O → 2HNO₃
+N₂O₅ + 2NaOH → 2NaNO₃ + H₂O
+2N₂O₅ → 4NO₂ + O₂
+
+40
+P₂O₅ + 3H₂O → 2H₃PO₄
+P₂O₅ + 6NaOH → 2Na₃PO₄ + 3H₂O
+P₂O₅ + 3CaO → Ca₃(PO₄)₂
+
+41
+P₂O₃ + 3H₂O → 2H₃PO₃
+P₂O₃ + 6NaOH → 2Na₃PO₃ + 3H₂O
+P₂O₃ + O₂ → P₂O₅
+
+42
+SiO₂ + 4HF → SiF₄↑ + 2H₂O
+SiO₂ + CaO → CaSiO₃
+SiO₂ + 2NaOH → Na₂SiO₃ + H₂O
+
+43
+Na₂O + H₂O → 2NaOH
+Na₂O + CO₂ → Na₂CO₃
+Na₂O + 2HCl → 2NaCl + H₂O
+
+44
+K₂O + H₂O → 2KOH
+K₂O + SO₃ → K₂SO₄
+K₂O + 2HNO₃ → 2KNO₃ + H₂O
+
+45
+Li₂O + H₂O → 2LiOH
+Li₂O + CO₂ → Li₂CO₃
+Li₂O + 2HBr → 2LiBr + H₂O
+
+46
+CaO + H₂O → Ca(OH)₂
+CaO + CO₂ → CaCO₃
+CaO + 2HCl → CaCl₂ + H₂O
+
+47
+MgO + H₂O → Mg(OH)₂(медленно)
+MgO + 2HCl → MgCl₂ + H₂O
+MgO + SO₃ → MgSO₄
+
+48
+BaO + H₂O → Ba(OH)₂
+BaO + CO₂ → BaCO₃
+BaO + H₂SO₄ → BaSO₄↓ + H₂O
+
+49
+Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O
+Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄
+Al₂O₃ + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂O
+
+50
+Fe₂O₃ + 6HCl → 2FeCl₃ + 3H₂O
+Fe₂O₃ + 3CO → 2Fe + 3CO₂
+Fe₂O₃ + 2Al → Al₂O₃ + 2Fe
+
+51
+FeO + 2HCl → FeCl₂ + H₂O
+FeO + CO → Fe + CO₂
+4FeO + O₂ → 2Fe₂O₃
+
+52
+Fe₃O₄ + 8HCl → FeCl₂ + 2FeCl₃ + 4H₂O
+Fe₃O₄ + 4CO → 3Fe + 4CO₂
+Fe₃O₄ + 8Al → 4Al₂O₃ + 9Fe
+
+53
+CuO + H₂SO₄ → CuSO₄ + H₂O
+CuO + H₂ → Cu + H₂O
+CuO + CO → Cu + CO₂
+
+54
+Cu₂O + H₂SO₄ → CuSO₄ + Cu + H₂O
+Cu₂O + 6HNO₃ → 2Cu(NO₃)₂ + 2NO₂↑ + 3H₂O
+Cu₂O + CO → 2Cu + CO₂
+
+55
+ZnO + 2HCl → ZnCl₂ + H₂O
+ZnO + 2NaOH + H₂O → Na₂Zn(OH)₄
+ZnO + C → Zn + CO
+
+56
+PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O
+PbO + 2NaOH + H₂O → Na₂Pb(OH)₄
+PbO + C → Pb + CO
+
+57
+PbO₂ + 4HCl → PbCl₂ + Cl₂↑ + 2H₂O
+2PbO₂ → 2PbO + O₂↑
+PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O + O₂↑
+
+58
+SnO + 2HCl → SnCl₂ + H₂O
+SnO + 2NaOH → Na₂SnO₂ + H₂O
+SnO + CO → Sn + CO₂
+
+59
+SnO₂ + 4HCl → SnCl₄ + 2H₂O
+SnO₂ + 2C → Sn + 2CO
+SnO₂ + 2NaOH → Na₂SnO₃ + H₂O
+
+60
+Ag₂O + 2HNO₃ → 2AgNO₃ + H₂O
+Ag₂O + H₂ → 2Ag + H₂O
+2Ag₂O → 4Ag + O₂↑
+
+61
+MnO + 2HCl → MnCl₂ + H₂O
+MnO + CO → Mn + CO₂
+MnO + SiO₂ → MnSiO₃
+
+62
+MnO₂ + 4HCl(конц.) → MnCl₂ + Cl₂↑ + 2H₂O
+2MnO₂ → 2MnO + O₂↑
+MnO₂ + H₂O₂ → MnO + O₂↑ + H₂O
+
+63
+2Mn₂O₇ → 4MnO₂ + 3O₂↑
+Mn₂O₇ + H₂O → 2HMnO₄
+Mn₂O₇ + 2C → 2MnO + 2CO₂
+
+64
+CrO + 2HCl → CrCl₂ + H₂O
+CrO + ½O₂ → Cr₂O₃
+CrO + CO → Cr + CO₂
+
+65
+Cr₂O₃ + 6HCl → 2CrCl₃ + 3H₂O
+Cr₂O₃ + 2Al → Al₂O₃ + 2Cr
+Cr₂O₃ + 2NaOH → 2NaCrO₂ + H₂O
+
+66
+CrO₃ + H₂O → H₂CrO₄
+CrO₃ + 2NaOH → Na₂CrO₄ + H₂O
+4CrO₃ → 2Cr₂O₃ + 3O₂↑
+
+67
+Cl₂O + H₂O → 2HClO
+Cl₂O + 2NaOH → 2NaClO + H₂O
+Cl₂O + HgO → HgCl₂·HgO
+
+68
+Cl₂O₇ + H₂O → 2HClO₄
+Cl₂O₇ + 2KOH → 2KClO₄ + H₂O
+2Cl₂O₇ → 2Cl₂ + 7O₂↑
+
+69
+Br₂O + H₂O → 2HBrO
+Br₂O + 2NaOH → 2NaBrO + H₂O
+2Br₂O → 2Br₂ + O₂↑
+
+70
+I₂O₅ + 5CO → I₂ + 5CO₂
+I₂O₅ + 5H₂O → 2HIO₃ + 4H₂O
+I₂O₅ + 2HNO₃ → 2HIO₃ + N₂O₅
+
+71
+HCl + NaOH → NaCl + H₂O
+2HCl + Zn → ZnCl₂ + H₂↑
+4HCl + MnO₂ → MnCl₂ + Cl₂↑ + 2H₂O
+
+72
+HBr + NaOH → NaBr + H₂O
+2HBr + Zn → ZnBr₂ + H₂↑
+2HBr + Cl₂ → 2HCl + Br₂
+
+73
+HI + NaOH → NaI + H₂O
+2HI + Zn → ZnI₂ + H₂↑
+2HI + Cl₂ → 2HCl + I₂
+
+74
+HF + NaOH → NaF + H₂O
+SiO₂ + 4HF → SiF₄↑ + 2H₂O
+2HF + Ca → CaF₂ + H₂↑
+
+75
+H₂S + 2NaOH → Na₂S + 2H₂O
+H₂S + Pb(NO₃)₂ → PbS↓ + 2HNO₃
+2H₂S + 3O₂ → 2SO₂ + 2H₂O
+
+76
+H₂Se + 2NaOH → Na₂Se + 2H₂O
+H₂Se + Cl₂ → Se + 2HCl
+H₂Se + O₂ → Se + H₂O
+
+77
+H₂Te + 2NaOH → Na₂Te + 2H₂O
+H₂Te + I₂ → Te + 2HI
+H₂Te + O₂ → Te + H₂O
+
+78
+NH₃ + HCl → NH₄Cl
+4NH₃ + 5O₂ → 4NO + 6H₂O
+NH₃ + H₂O ⇌ NH₄⁺ + OH⁻
+
+79
+PH₃ + 2O₂ → H₃PO₄
+PH₃ + HCl → PH₄Cl
+2PH₃ + 3O₂ → P₂O₃ + 3H₂O
+
+80
+AsH₃ → 2As + 3H₂
+AsH₃ + 3AgNO₃ → Ag₃As + 3HNO₃
+2AsH₃ + 3O₂ → As₂O₃ + 3H₂O
+
+81
+CH₄ + 2O₂ → CO₂ + 2H₂O
+CH₄ + Cl₂ → CH₃Cl + HCl
+CH₄ + 2H₂O → CO₂ + 4H₂
+
+82
+SiH₄ + 2O₂ → SiO₂ + 2H₂O
+SiH₄ + 2NaOH + H₂O → Na₂SiO₃ + 4H₂↑
+SiH₄ → Si + 2H₂
+
+83
+B₂H₆ + 3O₂ → B₂O₃ + 3H₂O
+B₂H₆ + 6H₂O → 2H₃BO₃ + 6H₂↑
+B₂H₆ + 2LiH → 2LiBH₄
+
+84
+NaH + H₂O → NaOH + H₂↑
+2NaH → 2Na + H₂
+NaH + HCl → NaCl + H₂↑
+
+85
+KH + H₂O → KOH + H₂↑
+KH + O₂ → KOH + H₂O₂
+KH + HCl → KCl + H₂↑
+
+86
+CaH₂ + 2H₂O → Ca(OH)₂ + 2H₂↑
+CaH₂ + O₂ → CaO + H₂O
+CaH₂ + Cl₂ → CaCl₂ + H₂↑
+
+87
+MgH₂ + 2H₂O → Mg(OH)₂ + 2H₂↑
+MgH₂ → Mg + H₂↑
+MgH₂ + 2HCl → MgCl₂ + 2H₂↑
+
+88
+2AlH₃ → 2Al + 3H₂↑
+AlH₃ + 3H₂O → Al(OH)₃ + 3H₂↑
+AlH₃ + 3HCl → AlCl₃ + 3H₂↑
+
+89
+NaCl + AgNO₃ → AgCl↓ + NaNO₃
+2NaCl + 2H₂O → 2NaOH + H₂↑ + Cl₂↑
+NaCl + H₂SO₄(конц.) → NaHSO₄ + HCl↑
+
+90
+KCl + AgNO₃ → AgCl↓ + KNO₃
+2KCl + 2H₂O → 2KOH + H₂↑ + Cl₂↑
+KCl + H₂SO₄(конц.) → KHSO₄ + HCl↑
+
+91
+MgCl₂ + 2NaOH → Mg(OH)₂↓ + 2NaCl
+MgCl₂(расплав) → Mg + Cl₂↑
+MgCl₂ + Na₂CO₃ → MgCO₃↓ + 2NaCl
+
+92
+CaCl₂ + Na₂CO₃ → CaCO₃↓ + 2NaCl
+CaCl₂ + 2AgNO₃ → 2AgCl↓ + Ca(NO₃)₂
+CaCl₂ + H₂SO₄ → CaSO₄↓ + 2HCl
+
+93
+AlCl₃ + 3NaOH → Al(OH)₃↓ + 3NaCl
+AlCl₃ + 3H₂O ⇌ Al(OH)₃ + 3HCl
+2AlCl₃ + 3Na₂S + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑ + 6NaCl
+
+94
+FeCl₂ + 2NaOH → Fe(OH)₂↓ + 2NaCl
+2FeCl₂ + Cl₂ → 2FeCl₃
+FeCl₂ + Zn → ZnCl₂ + Fe
+
+95
+FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl
+2FeCl₃ + Fe → 3FeCl₂
+FeCl₃ + 3AgNO₃ → 3AgCl↓ + Fe(NO₃)₃
+
+96
+CuCl₂ + 2NaOH → Cu(OH)₂↓ + 2NaCl
+CuCl₂ + Fe → FeCl₂ + Cu
+CuCl₂ + H₂S → CuS↓ + 2HCl
+
+97
+ZnCl₂ + 2NaOH → Zn(OH)₂↓ + 2NaCl
+ZnCl₂ + 2AgNO₃ → 2AgCl↓ + Zn(NO₃)₂
+ZnCl₂ + Na₂S → ZnS↓ + 2NaCl
+
+98
+2AgCl → 2Ag + Cl₂↑
+AgCl + 2NH₃ → Ag(NH₃)₂Cl
+AgCl + Na₂S₂O₃ → NaAg(S₂O₃) + NaCl
+
+99
+PbCl₂ + H₂S → PbS↓ + 2HCl
+PbCl₂ + 2KI → PbI₂↓ + 2KCl
+PbCl₂ + H₂O(гор.) → Pb(OH)Cl + HCl
+
+100
+HgCl₂ + 2KI → HgI₂↓ + 2KCl
+HgCl₂ + H₂S → HgS↓ + 2HCl
+HgCl₂ + SnCl₂ → Hg₂Cl₂↓ + SnCl₄
+
+101
+NaBr + AgNO₃ → AgBr↓ + NaNO₃
+2NaBr + Cl₂ → 2NaCl + Br₂
+NaBr + H₂SO₄(конц.) → NaHSO₄ + HBr↑
+
+102
+KBr + AgNO₃ → AgBr↓ + KNO₃
+2KBr + Cl₂ → 2KCl + Br₂
+KBr + H₂SO₄(конц.) → KHSO₄ + HBr↑
+
+103
+CaBr₂ + 2AgNO₃ → 2AgBr↓ + Ca(NO₃)₂
+CaBr₂ + Cl₂ → CaCl₂ + Br₂
+CaBr₂ + Na₂CO₃ → CaCO₃↓ + 2NaBr
+
+104
+2AgBr → 2Ag + Br₂
+AgBr + 2Na₂S₂O₃ → Na₃Ag(S₂O₃)₂ + NaBr
+AgBr + NaCN → AgCN + NaBr
+
+105
+PbBr₂ + H₂S → PbS↓ + 2HBr
+PbBr₂ + 2NaOH → Pb(OH)₂↓ + 2NaBr
+PbBr₂ + Cl₂ → PbCl₂ + Br₂
+
+106
+NaI + AgNO₃ → AgI↓ + NaNO₃
+2NaI + Cl₂ → 2NaCl + I₂
+NaI + H₂SO₄(конц.) → NaHSO₄ + HI↑
+
+107
+KI + AgNO₃ → AgI↓ + KNO₃
+2KI + Cl₂ → 2KCl + I₂
+KI + H₂O₂ + H₂SO₄ → K₂SO₄ + I₂ + 2H₂O
+
+108
+CaI₂ + 2AgNO₃ → 2AgI↓ + Ca(NO₃)₂
+CaI₂ + Cl₂ → CaCl₂ + I₂
+CaI₂ + Na₂CO₃ → CaCO₃↓ + 2NaI
+
+109
+2AgI → 2Ag + I₂
+AgI + Na₂S₂O₃ → NaAg(S₂O₃) + NaI
+AgI + KCN → AgCN + KI
+
+110
+PbI₂ + 2KNO₃ → Pb(NO₃)₂ + 2KI
+PbI₂ + H₂S → PbS↓ + 2HI
+PbI₂ + 2NaOH → Pb(OH)₂↓ + 2NaI
+
+111
+NaF + CaCl₂ → CaF₂↓ + 2NaCl
+NaF + H₂SO₄(конц.) → NaHSO₄ + HF↑
+NaF + AgNO₃ → AgF + NaNO₃
+
+112
+CaF₂ + H₂SO₄(конц.) → CaSO₄ + 2HF↑
+CaF₂ + SiO₂ + H₂SO₄ → CaSiF₆ + 2H₂O + SO₂
+CaF₂ + Na₂CO₃ → CaCO₃ + 2NaF
+
+113
+MgF₂ + H₂SO₄ → MgSO₄ + 2HF↑
+MgF₂ + 2NaOH → Mg(OH)₂ + 2NaF
+MgF₂ + CaCl₂ → CaF₂ + MgCl₂
+
+114
+Na₂S + 2HCl → 2NaCl + H₂S↑
+Na₂S + Pb(NO₃)₂ → PbS↓ + 2NaNO₃
+Na₂S + S → Na₂S₂
+
+115
+K₂S + 2HCl → 2KCl + H₂S↑
+K₂S + CuSO₄ → CuS↓ + K₂SO₄
+K₂S + O₂ + 2H₂O → 2KOH + S + H₂O₂
+
+116
+CaS + 2HCl → CaCl₂ + H₂S↑
+CaS + CO₂ + H₂O → CaCO₃ + H₂S↑
+CaS + O₂ → CaSO₄
+
+117
+MgS + 2HCl → MgCl₂ + H₂S↑
+MgS + H₂O → Mg(OH)₂ + H₂S↑
+MgS + O₂ → MgO + SO₂
+
+118
+Al₂S₃ + 6H₂O → 2Al(OH)₃↓ + 3H₂S↑
+Al₂S₃ + 6HCl → 2AlCl₃ + 3H₂S↑
+Al₂S₃ + 3O₂ → Al₂O₃ + 3SO₂
+
+119
+FeS + 2HCl → FeCl₂ + H₂S↑
+FeS + O₂ → Fe₂O₃ + SO₂
+FeS + H₂SO₄ → FeSO₄ + H₂S↑
+
+120
+4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂
+FeS₂ + 2HCl → FeCl₂ + H₂S + S
+FeS₂ + H₂ → FeS + H₂S
+
+121
+CuS + 4HNO₃ → Cu(NO₃)₂ + S + 2NO₂↑ + 2H₂O
+CuS + 2O₂ → CuSO₄
+CuS + 8HNO₃(конц.) → CuSO₄ + 8NO₂↑ + 4H₂O
+
+122
+ZnS + 2HCl → ZnCl₂ + H₂S↑
+ZnS + 2O₂ → ZnSO₄
+ZnS + 4HNO₃ → Zn(NO₃)₂ + S + 2NO₂↑ + 2H₂O
+
+123
+PbS + 2HNO₃ → Pb(NO₃)₂ + H₂S↑
+PbS + 4H₂O₂ → PbSO₄ + 4H₂O
+2PbS + 3O₂ → 2PbO + 2SO₂
+
+124
+Ag₂S + 4HNO₃ → 2AgNO₃ + S + 2NO₂↑ + 2H₂O
+Ag₂S + 2Al + 3H₂O → 6Ag + Al₂S₃ + 3H₂O
+Ag₂S + O₂ → 2Ag + SO₂
+
+125
+HgS + O₂ → Hg + SO₂
+HgS + 8HNO₃ → Hg(NO₃)₂ + H₂SO₄ + 8NO₂↑ + 4H₂O
+HgS + Na₂S → Na₂HgS₂
+
+126
+Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃↑
+Mg₃N₂ + 8HCl → 3MgCl₂ + 2NH₄Cl
+Mg₃N₂ + 3CO₂ → 3MgO + N₂ + 3CO
+
+127
+Ca₃N₂ + 6H₂O → 3Ca(OH)₂ + 2NH₃↑
+Ca₃N₂ + 6HCl → 3CaCl₂ + 2NH₄Cl
+Ca₃N₂ + 3O₂ → 3CaO + N₂
+
+128
+AlN + 3H₂O → Al(OH)₃ + NH₃↑
+AlN + 4HCl → AlCl₃ + NH₄Cl
+AlN + NaOH + H₂O → NaAlO₂ + NH₃↑
+
+129
+CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂↑
+CaC₂ + O₂ → CaO + 2CO
+CaC₂ + N₂ → CaCN₂ + C
+
+130
+Al₄C₃ + 12H₂O → 4Al(OH)₃ + 3CH₄↑
+Al₄C₃ + 12HCl → 4AlCl₃ + 3CH₄↑
+Al₄C₃ + 9O₂ → 2Al₂O₃ + 3CO₂
+
+131
+H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O
+Cu + 2H₂SO₄(конц.) → CuSO₄ + SO₂↑ + 2H₂O
+H₂SO₄ + BaCl₂ → BaSO₄↓ + 2HCl
+
+132
+H₂SO₃ + 2NaOH → Na₂SO₃ + 2H₂O
+H₂SO₃ + Br₂ + H₂O → H₂SO₄ + 2HBr
+H₂SO₃ ⇌ SO₂↑ + H₂O
+
+133
+HNO₃ + NaOH → NaNO₃ + H₂O
+Cu + 4HNO₃(конц.) → Cu(NO₃)₂ + 2NO₂↑ + 2H₂O
+3Cu + 8HNO₃(разб.) → 3Cu(NO₃)₂ + 2NO↑ + 4H₂O
+
+134
+HNO₂ + NaOH → NaNO₂ + H₂O
+3HNO₂ → HNO₃ + 2NO↑ + H₂O
+2HNO₂ + 2HI → I₂ + 2NO↑ + 2H₂O
+
+135
+H₃PO₄ + 3NaOH → Na₃PO₄ + 3H₂O
+H₃PO₄ + CaCl₂ → CaHPO₄↓ + 2HCl
+2H₃PO₄ + 3MgO → Mg₃(PO₄)₂ + 3H₂O
+
+136
+H₃PO₃ + 2NaOH → Na₂HPO₃ + 2H₂O
+H₃PO₃ + I₂ + H₂O → H₃PO₄ + 2HI
+4H₃PO₃ → 3H₃PO₄ + PH₃↑
+
+137
+H₂CO₃ ⇌ CO₂↑ + H₂O
+H₂CO₃ + Ca(OH)₂ → CaCO₃↓ + 2H₂O
+H₂CO₃ + 2NH₃ → (NH₄)₂CO₃
+
+138
+H₂SiO₃ + 2NaOH → Na₂SiO₃ + 2H₂O
+H₂SiO₃ → SiO₂ + H₂O
+H₂SiO₃ + Ca(OH)₂ → CaSiO₃ + 2H₂O
+
+139
+HClO ⇌ HCl + O
+2HClO → 2HCl + O₂↑
+HClO + NaOH → NaClO + H₂O
+
+140
+HClO₃ + NaOH → NaClO₃ + H₂O
+3HClO₃ → HClO₄ + 2ClO₂↑ + H₂O
+6HClO₃ + I₂ → 2HIO₃ + 5Cl₂ + 3H₂O
+
+141
+HClO₄ + NaOH → NaClO₄ + H₂O
+HClO₄ + P₂O₅ → 2HPO₃ + Cl₂O₇
+4HClO₄ → 2Cl₂↑ + 7O₂↑ + 2H₂O
+
+142
+HBrO₃ + NaOH → NaBrO₃ + H₂O
+6HBrO₃ + I₂ → 2HIO₃ + 3Br₂ + 3H₂O
+4HBrO₃ → 2Br₂ + 5O₂↑ + 2H₂O
+
+143
+HIO₃ + NaOH → NaIO₃ + H₂O
+5HIO₃ + 2P → 5HIO₂ + P₂O₅
+2HIO₃ → I₂O₅ + H₂O
+
+144
+H₂SeO₄ + 2NaOH → Na₂SeO₄ + 2H₂O
+H₂SeO₄ + 2HCl → H₂SeO₃ + Cl₂↑ + H₂O
+H₂SeO₄ + BaCl₂ → BaSeO₄↓ + 2HCl
+
+145
+HMnO₄ + NaOH → NaMnO₄ + H₂O
+2HMnO₄ + 3H₂SO₃ → 2MnSO₄ + 3H₂SO₄ + H₂O
+4HMnO₄ → 4MnO₂ + 3O₂↑ + 2H₂O
+
+146
+H₂CrO₄ + 2NaOH → Na₂CrO₄ + 2H₂O
+H₂CrO₄ + BaCl₂ → BaCrO₄↓ + 2HCl
+2H₂CrO₄ ⇌ H₂Cr₂O₇ + H₂O
+
+147
+H₂Cr₂O₇ + 2NaOH → Na₂Cr₂O₇ + 2H₂O
+H₂Cr₂O₇ + 3SO₂ → Cr₂(SO₄)₃ + H₂O
+H₂Cr₂O₇ + H₂O → 2H₂CrO₄
+
+148
+H₃AsO₄ + 3NaOH → Na₃AsO₄ + 3H₂O
+H₃AsO₄ + 2HI + 2HCl → H₃AsO₃ + I₂ + 2H₂O + 2HCl
+2H₃AsO₄ → As₂O₅ + 3H₂O
+
+149
+H₃AsO₃ + 3NaOH → Na₃AsO₃ + 3H₂O
+H₃AsO₃ + I₂ + H₂O → H₃AsO₄ + 2HI
+2H₃AsO₃ → As₂O₃ + 3H₂O
+
+150
+HCN + NaOH → NaCN + H₂O
+2HCN + O₂ → 2CO₂ + N₂ + 2H₂O
+HCN + Cl₂ → CNCl + HCl
+
+151
+HSCN + NaOH → NaSCN + H₂O
+4HSCN + 9O₂ → 4CO₂ + 2N₂ + 4SO₂ + 2H₂O
+HSCN + Br₂ → BrSCN + HBr
+
+152
+H₃BO₃ + 3NaOH → Na₃BO₃ + 3H₂O
+H₃BO₃ → HBO₂ + H₂O
+H₃BO₃ + CH₃OH → B(OCH₃)₃ + 3H₂O
+
+153
+CH₃COOH + NaOH → CH₃COONa + H₂O
+CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂↑
+
+154
+HCOOH + NaOH → HCOONa + H₂O
+HCOOH + Ag(NH₃)₂OH → CO₂ + 2Ag↓ + 4NH₃ + H₂O
+HCOOH + H₂SO₄(конц.) → CO↑ + H₂SO₄·H₂O
+
+155
+C₂H₅COOH + NaOH → C₂H₅COONa + H₂O
+C₂H₅COOH + Cl₂ → CH₃CHClCOOH + HCl
+2C₂H₅COOH + CaO → (C₂H₅COO)₂Ca + H₂O
+
+156
+C₆H₅COOH + NaOH → C₆H₅COONa + H₂O
+C₆H₅COOH + C₂H₅OH ⇌ C₆H₅COOC₂H₅ + H₂O
+C₆H₅COOH + SOCl₂ → C₆H₅COCl + SO₂↑ + HCl↑
+
+157
+H₂C₂O₄ + 2NaOH → Na₂C₂O₄ + 2H₂O
+H₂C₂O₄ + 2KMnO₄ + 3H₂SO₄ → 2MnSO₄ + K₂SO₄ + 10CO₂↑ + 8H₂O
+H₂C₂O₄ → CO↑ + CO₂↑ + H₂O
+
+158
+C₆H₈O₇ + 3NaOH → Na₃C₆H₅O₇ + 3H₂O
+C₆H₈O₇ + 3Ca(OH)₂ → Ca₃(C₆H₅O₇)₂ + 6H₂O
+C₆H₈O₇ → C₅H₄O₅ + CO₂ + H₂O
+
+159
+HClO₂ + NaOH → NaClO₂ + H₂O
+5HClO₂ → 4ClO₂ + HCl + 2H₂O
+HClO₂ + 2H₂S → S + HCl + 2H₂O
+
+160
+HBrO + NaOH → NaBrO + H₂O
+3HBrO → 2Br₂ + HBrO₃ + H₂O
+HBrO + H₂O₂ → HBr + O₂↑ + H₂O
+
+161
+NaOH + HCl → NaCl + H₂O
+2NaOH + CO₂ → Na₂CO₃ + H₂O
+2NaOH + Zn → Na₂ZnO₂ + H₂↑
+
+162
+KOH + HCl → KCl + H₂O
+2KOH + SO₂ → K₂SO₃ + H₂O
+2KOH + Al₂O₃ + 3H₂O → 2KAl(OH)₄
+
+163
+LiOH + HCl → LiCl + H₂O
+2LiOH + CO₂ → Li₂CO₃ + H₂O
+2LiOH + SiO₂ → Li₂SiO₃ + H₂O
+
+164
+Ca(OH)₂ + 2HCl → CaCl₂ + 2H₂O
+Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O
+Ca(OH)₂ + Na₂CO₃ → CaCO₃↓ + 2NaOH
+
+165
+Ba(OH)₂ + 2HCl → BaCl₂ + 2H₂O
+Ba(OH)₂ + SO₂ → BaSO₃↓ + H₂O
+Ba(OH)₂ + H₂SO₄ → BaSO₄↓ + 2H₂O
+
+166
+Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O
+Mg(OH)₂ → MgO + H₂O
+Mg(OH)₂ + H₂SO₄ → MgSO₄ + 2H₂O
+
+167
+Al(OH)₃ + 3HCl → AlCl₃ + 3H₂O
+Al(OH)₃ + NaOH → NaAl(OH)₄
+2Al(OH)₃ → Al₂O₃ + 3H₂O
+
+168
+Zn(OH)₂ + 2HCl → ZnCl₂ + 2H₂O
+Zn(OH)₂ + 2NaOH → Na₂Zn(OH)₄
+Zn(OH)₂ → ZnO + H₂O
+
+169
+Fe(OH)₃ + 3HCl → FeCl₃ + 3H₂O
+2Fe(OH)₃ → Fe₂O₃ + 3H₂O
+Fe(OH)₃ + 3HNO₃ → Fe(NO₃)₃ + 3H₂O
+
+170
+Fe(OH)₂ + 2HCl → FeCl₂ + 2H₂O
+4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃
+Fe(OH)₂ → FeO + H₂O
+
+171
+Cu(OH)₂ + 2HCl → CuCl₂ + 2H₂O
+Cu(OH)₂ + 4NH₃ → Cu(NH₃)₄(OH)₂
+Cu(OH)₂ → CuO + H₂O
+
+172
+Cr(OH)₃ + 3HCl → CrCl₃ + 3H₂O
+Cr(OH)₃ + NaOH → NaCr(OH)₄
+2Cr(OH)₃ → Cr₂O₃ + 3H₂O
+
+173
+Mn(OH)₂ + 2HCl → MnCl₂ + 2H₂O
+Mn(OH)₂ + O₂ → MnO(OH)₂
+Mn(OH)₂ → MnO + H₂O
+
+174
+Ni(OH)₂ + 2HCl → NiCl₂ + 2H₂O
+Ni(OH)₂ + 6NH₃ → Ni(NH₃)₆(OH)₂
+Ni(OH)₂ → NiO + H₂O
+
+175
+Co(OH)₂ + 2HCl → CoCl₂ + 2H₂O
+Co(OH)₂ + ½O₂ + H₂O → 2Co(OH)₃
+Co(OH)₂ → CoO + H₂O
+
+176
+Pb(OH)₂ + 2HNO₃ → Pb(NO₃)₂ + 2H₂O
+Pb(OH)₂ + 2NaOH → Na₂Pb(OH)₄
+Pb(OH)₂ → PbO + H₂O
+
+177
+Sn(OH)₂ + 2HCl → SnCl₂ + 2H₂O
+Sn(OH)₂ + 2NaOH → Na₂Sn(OH)₄
+Sn(OH)₂ → SnO + H₂O
+
+178
+2AgOH → Ag₂O + H₂O
+AgOH + 2NH₃ → Ag(NH₃)₂OH
+AgOH + HCl → AgCl↓ + H₂O
+
+179
+NH₄OH + HCl → NH₄Cl + H₂O
+2NH₄OH + CuSO₄ → Cu(OH)₂↓ + (NH₄)₂SO₄
+NH₄OH → NH₃↑ + H₂O
+
+180
+Be(OH)₂ + 2HCl → BeCl₂ + 2H₂O
+Be(OH)₂ + 2NaOH → Na₂Be(OH)₄
+Be(OH)₂ → BeO + H₂O
+
+181
+Sr(OH)₂ + 2HCl → SrCl₂ + 2H₂O
+Sr(OH)₂ + CO₂ → SrCO₃↓ + H₂O
+Sr(OH)₂ + H₂SO₄ → SrSO₄↓ + 2H₂O
+
+182
+Ra(OH)₂ + 2HCl → RaCl₂ + 2H₂O
+Ra(OH)₂ + CO₂ → RaCO₃↓ + H₂O
+Ra(OH)₂ → RaO + H₂O
+
+183
+CsOH + HCl → CsCl + H₂O
+2CsOH + CO₂ → Cs₂CO₃ + H₂O
+CsOH + Al → CsAlO₂ + H₂↑
+
+184
+RbOH + HCl → RbCl + H₂O
+2RbOH + SO₂ → Rb₂SO₃ + H₂O
+RbOH + Si → Rb₂SiO₃ + 2H₂↑
+
+185
+TlOH + HCl → TlCl + H₂O
+2TlOH + CO₂ → Tl₂CO₃ + H₂O
+TlOH + I₂ → TlI + HIO + H₂O
+
+186
+Bi(OH)₃ + 3HCl → BiCl₃ + 3H₂O
+Bi(OH)₃ + 3HNO₃ → Bi(NO₃)₃ + 3H₂O
+2Bi(OH)₃ → Bi₂O₃ + 3H₂O
+
+187
+Sb(OH)₃ + 3HCl → SbCl₃ + 3H₂O
+Sb(OH)₃ + 3NaOH → Na₃SbO₃ + 3H₂O
+2Sb(OH)₃ → Sb₂O₃ + 3H₂O
+
+188
+Ga(OH)₃ + 3HCl → GaCl₃ + 3H₂O
+Ga(OH)₃ + NaOH → NaGa(OH)₄
+2Ga(OH)₃ → Ga₂O₃ + 3H₂O
+
+189
+In(OH)₃ + 3HCl → InCl₃ + 3H₂O
+In(OH)₃ + 3HNO₃ → In(NO₃)₃ + 3H₂O
+2In(OH)₃ → In₂O₃ + 3H₂O
+
+190
+Sc(OH)₃ + 3HCl → ScCl₃ + 3H₂O
+Sc(OH)₃ + 3HNO₃ → Sc(NO₃)₃ + 3H₂O
+2Sc(OH)₃ → Sc₂O₃ + 3H₂O
+
+191
+Na₂SO₄ + BaCl₂ → BaSO₄↓ + 2NaCl
+Na₂SO₄ + C → Na₂S + 4CO
+Na₂SO₄ + 2HCl → 2NaCl + H₂SO₄
+
+192
+K₂SO₄ + BaCl₂ → BaSO₄↓ + 2KCl
+K₂SO₄ + C → K₂S + 4CO
+K₂SO₄ + Pb(NO₃)₂ → PbSO₄↓ + 2KNO₃
+
+193
+CaSO₄ + Na₂CO₃ → CaCO₃↓ + Na₂SO₄
+CaSO₄ + 2C → CaS + 2CO₂
+CaSO₄ + H₂O → CaSO₄·2H₂O
+
+194
+MgSO₄ + 2NaOH → Mg(OH)₂↓ + Na₂SO₄
+MgSO₄ + BaCl₂ → BaSO₄↓ + MgCl₂
+MgSO₄ → MgO + SO₃↑
+
+195
+BaSO₄ + 4C → BaS + 4CO
+BaSO₄ + Na₂CO₃ → BaCO₃ + Na₂SO₄
+BaSO₄ + H₂SO₄(конц.) → Ba(HSO₄)₂
+
+196
+Al₂(SO₄)₃ + 6NaOH → 2Al(OH)₃↓ + 3Na₂SO₄
+Al₂(SO₄)₃ + 3BaCl₂ → 3BaSO₄↓ + 2AlCl₃
+Al₂(SO₄)₃ → Al₂O₃ + 3SO₃↑
+
+197
+FeSO₄ + 2NaOH → Fe(OH)₂↓ + Na₂SO₄
+2FeSO₄ → Fe₂O₃ + SO₂↑ + SO₃↑
+FeSO₄ + Cl₂ → FeCl₃ + SO₂
+
+198
+Fe₂(SO₄)₃ + 6NaOH → 2Fe(OH)₃↓ + 3Na₂SO₄
+Fe₂(SO₄)₃ + Fe → 3FeSO₄
+Fe₂(SO₄)₃ → Fe₂O₃ + 3SO₃↑
+
+199
+CuSO₄ + 2NaOH → Cu(OH)₂↓ + Na₂SO₄
+CuSO₄ + Fe → FeSO₄ + Cu
+CuSO₄ + 5H₂O → CuSO₄·5H₂O
+
+200
+ZnSO₄ + 2NaOH → Zn(OH)₂↓ + Na₂SO₄
+ZnSO₄ + BaCl₂ → BaSO₄↓ + ZnCl₂
+ZnSO₄ → ZnO + SO₃↑
+
+201
+PbSO₄ + 2NaOH → Pb(OH)₂↓ + Na₂SO₄
+PbSO₄ + 4NaOH → Na₂Pb(OH)₄ + Na₂SO₄
+PbSO₄ + H₂S → PbS + H₂SO₄
+
+202
+Ag₂SO₄ + 2NaCl → 2AgCl↓ + Na₂SO₄
+Ag₂SO₄ + Ba(NO₃)₂ → BaSO₄↓ + 2AgNO₃
+Ag₂SO₄ → 2Ag + SO₂ + O₂
+
+203
+NaHSO₄ + NaOH → Na₂SO₄ + H₂O
+NaHSO₄ + BaCl₂ → BaSO₄↓ + NaCl + HCl
+2NaHSO₄ → Na₂S₂O₇ + H₂O
+
+204
+KHSO₄ + KOH → K₂SO₄ + H₂O
+KHSO₄ + BaCl₂ → BaSO₄↓ + KCl + HCl
+KHSO₄ → K₂S₂O₇ + H₂O
+
+205
+Ca(HSO₄)₂ + 2NaOH → CaSO₄ + Na₂SO₄ + 2H₂O
+Ca(HSO₄)₂ + Ca(OH)₂ → 2CaSO₄ + 2H₂O
+Ca(HSO₄)₂ → CaSO₄ + SO₃ + H₂O
+
+206
+NaNO₃ + H₂SO₄(конц.) → NaHSO₄ + HNO₃↑
+2NaNO₃ → 2NaNO₂ + O₂↑
+NaNO₃ + C → NaNO₂ + CO
+
+207
+KNO₃ + H₂SO₄(конц.) → KHSO₄ + HNO₃↑
+2KNO₃ → 2KNO₂ + O₂↑
+KNO₃ + 3C + S → K₂S + N₂ + 3CO₂
+
+208
+Ca(NO₃)₂ + Na₂CO₃ → CaCO₃↓ + 2NaNO₃
+2Ca(NO₃)₂ → 2CaO + 4NO₂↑ + O₂↑
+Ca(NO₃)₂ + H₂SO₄ → CaSO₄ + 2HNO₃
+
+209
+Mg(NO₃)₂ + 2NaOH → Mg(OH)₂↓ + 2NaNO₃
+2Mg(NO₃)₂ → 2MgO + 4NO₂↑ + O₂↑
+Mg(NO₃)₂ + Na₂CO₃ → MgCO₃↓ + 2NaNO₃
+
+210
+Ba(NO₃)₂ + Na₂SO₄ → BaSO₄↓ + 2NaNO₃
+2Ba(NO₃)₂ → 2BaO + 4NO₂↑ + O₂↑
+Ba(NO₃)₂ + K₂CrO₄ → BaCrO₄↓ + 2KNO₃
+
+211
+Al(NO₃)₃ + 3NaOH → Al(OH)₃↓ + 3NaNO₃
+4Al(NO₃)₃ → 2Al₂O₃ + 12NO₂↑ + 3O₂↑
+Al(NO₃)₃ + 3NH₃ + 3H₂O → Al(OH)₃↓ + 3NH₄NO₃
+
+212
+Fe(NO₃)₂ + 2NaOH → Fe(OH)₂↓ + 2NaNO₃
+4Fe(NO₃)₂ → 2Fe₂O₃ + 8NO₂↑ + O₂↑
+Fe(NO₃)₂ + Cl₂ → Fe(NO₃)₃ + Cl⁻
+
+213
+Fe(NO₃)₃ + 3NaOH → Fe(OH)₃↓ + 3NaNO₃
+4Fe(NO₃)₃ → 2Fe₂O₃ + 12NO₂↑ + 3O₂↑
+Fe(NO₃)₃ + 3KSCN → Fe(SCN)₃ + 3KNO₃
+
+214
+Cu(NO₃)₂ + 2NaOH → Cu(OH)₂↓ + 2NaNO₃
+2Cu(NO₃)₂ → 2CuO + 4NO₂↑ + O₂↑
+Cu(NO₃)₂ + Zn → Zn(NO₃)₂ + Cu
+
+215
+Zn(NO₃)₂ + 2NaOH → Zn(OH)₂↓ + 2NaNO₃
+2Zn(NO₃)₂ → 2ZnO + 4NO₂↑ + O₂↑
+Zn(NO₃)₂ + H₂S → ZnS↓ + 2HNO₃
+
+216
+Pb(NO₃)₂ + 2KI → PbI₂↓ + 2KNO₃
+2Pb(NO₃)₂ → 2PbO + 4NO₂↑ + O₂↑
+Pb(NO₃)₂ + H₂SO₄ → PbSO₄↓ + 2HNO₃
+
+217
+AgNO₃ + NaCl → AgCl↓ + NaNO₃
+2AgNO₃ → 2Ag + 2NO₂↑ + O₂↑
+AgNO₃ + NH₃ + H₂O → Ag₂O + NH₄NO₃
+
+218
+NH₄NO₃ + NaOH → NaNO₃ + NH₃↑ + H₂O
+NH₄NO₃ → N₂O↑ + 2H₂O
+2NH₄NO₃ → 2N₂↑ + O₂↑ + 4H₂O
+
+219
+NaNO₂ + HCl → NaCl + HNO₂
+5NaNO₂ + 2KMnO₄ + 3H₂SO₄ → 5NaNO₃ + 2MnSO₄ + K₂SO₄ + 3H₂O
+3NaNO₂ + NH₄Cl → 3NaCl + N₂↑ + 2H₂O
+
+220
+KNO₂ + HCl → KCl + HNO₂
+2KNO₂ + O₂ → 2KNO₃
+KNO₂ + NH₄Cl → KCl + N₂↑ + 2H₂O
+
+221
+Na₂CO₃ + 2HCl → 2NaCl + CO₂↑ + H₂O
+Na₂CO₃ + Ca(OH)₂ → CaCO₃↓ + 2NaOH
+Na₂CO₃ + SiO₂ → Na₂SiO₃ + CO₂↑
+
+222
+K₂CO₃ + 2HCl → 2KCl + CO₂↑ + H₂O
+K₂CO₃ + CaCl₂ → CaCO₃↓ + 2KCl
+K₂CO₃ + Ba(OH)₂ → BaCO₃↓ + 2KOH
+
+223
+CaCO₃ + 2HCl → CaCl₂ + CO₂↑ + H₂O
+CaCO₃ → CaO + CO₂↑
+CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂
+
+224
+MgCO₃ + 2HCl → MgCl₂ + CO₂↑ + H₂O
+MgCO₃ → MgO + CO₂↑
+MgCO₃ + H₂O + CO₂ → Mg(HCO₃)₂
+
+225
+BaCO₃ + 2HCl → BaCl₂ + CO₂↑ + H₂O
+BaCO₃ → BaO + CO₂↑
+BaCO₃ + H₂SO₄ → BaSO₄↓ + CO₂↑ + H₂O
+
+226
+FeCO₃ + 2HCl → FeCl₂ + CO₂↑ + H₂O
+4FeCO₃ + O₂ → 2Fe₂O₃ + 4CO₂
+FeCO₃ → FeO + CO₂↑
+
+227
+CuCO₃ + 2HCl → CuCl₂ + CO₂↑ + H₂O
+CuCO₃ → CuO + CO₂↑
+CuCO₃ + H₂ → Cu + H₂O + CO₂
+
+228
+ZnCO₃ + 2HCl → ZnCl₂ + CO₂↑ + H₂O
+ZnCO₃ → ZnO + CO₂↑
+ZnCO₃ + C → Zn + 2CO
+
+229
+PbCO₃ + 2HCl → PbCl₂ + CO₂↑ + H₂O
+PbCO₃ → PbO + CO₂↑
+PbCO₃ + H₂S → PbS + H₂O + CO₂
+
+230
+Ag₂CO₃ + 2HCl → 2AgCl↓ + CO₂↑ + H₂O
+Ag₂CO₃ → 2Ag + CO₂↑ + ½O₂↑
+Ag₂CO₃ + 2NH₃ → Ag(NH₃)₂₂CO₃
+
+231
+NaHCO₃ + HCl → NaCl + CO₂↑ + H₂O
+2NaHCO₃ → Na₂CO₃ + CO₂↑ + H₂O
+NaHCO₃ + NaOH → Na₂CO₃ + H₂O
+
+232
+KHCO₃ + HCl → KCl + CO₂↑ + H₂O
+2KHCO₃ → K₂CO₃ + CO₂↑ + H₂O
+KHCO₃ + Ca(OH)₂ → CaCO₃↓ + KOH + H₂O
+
+233
+Ca(HCO₃)₂ + 2HCl → CaCl₂ + 2CO₂↑ + 2H₂O
+Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O
+Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O
+
+234
+Mg(HCO₃)₂ + 2HCl → MgCl₂ + 2CO₂↑ + 2H₂O
+Mg(HCO₃)₂ → MgCO₃↓ + CO₂↑ + H₂O
+Mg(HCO₃)₂ + Ca(OH)₂ → MgCO₃↓ + CaCO₃↓ + 2H₂O
+
+235
+Na₃PO₄ + 3AgNO₃ → Ag₃PO₄↓ + 3NaNO₃
+Na₃PO₄ + 3HCl → 3NaCl + H₃PO₄
+Na₃PO₄ + CaCl₂ → Ca₃(PO₄)₂↓ + NaCl
+
+236
+K₃PO₄ + 3AgNO₃ → Ag₃PO₄↓ + 3KNO₃
+K₃PO₄ + 3HCl → 3KCl + H₃PO₄
+K₃PO₄ + FeCl₃ → FePO₄↓ + 3KCl
+
+237
+Ca₃(PO₄)₂ + 3H₂SO₄ → 3CaSO₄ + 2H₃PO₄
+Ca₃(PO₄)₂ + 4H₃PO₄ → 3Ca(H₂PO₄)₂
+Ca₃(PO₄)₂ + 5C + 3SiO₂ → 3CaSiO₃ + 5CO + 2P
+
+238
+Mg₃(PO₄)₂ + 6HCl → 3MgCl₂ + 2H₃PO₄
+Mg₃(PO₄)₂ + 4H₃PO₄ → 3Mg(H₂PO₄)₂
+Mg₃(PO₄)₂ → 3MgO + P₂O₅
+
+239
+AlPO₄ + 3HCl → AlCl₃ + H₃PO₄
+AlPO₄ + 4NaOH → NaAl(OH)₄ + Na₃PO₄
+AlPO₄ → Al₂O₃ + P₂O₅
+
+240
+FePO₄ + 3HCl → FeCl₃ + H₃PO₄
+FePO₄ + 3NaOH → Fe(OH)₃↓ + Na₃PO₄
+2FePO₄ → Fe₂O₃ + P₂O₅
+
+241
+Zn₃(PO₄)₂ + 6HCl → 3ZnCl₂ + 2H₃PO₄
+Zn₃(PO₄)₂ + 6NaOH → 3Zn(OH)₂↓ + 2Na₃PO₄
+Zn₃(PO₄)₂ → 3ZnO + P₂O₅
+
+242
+Na₂HPO₄ + 2HCl → 2NaCl + H₃PO₄
+Na₂HPO₄ + Ca(OH)₂ → CaHPO₄↓ + 2NaOH
+Na₂HPO₄ + AgNO₃ → Ag₂HPO₄↓ + 2NaNO₃
+
+243
+NaH₂PO₄ + NaOH → Na₂HPO₄ + H₂O
+NaH₂PO₄ + 2AgNO₃ → AgH₂PO₄↓ + 2NaNO₃
+NaH₂PO₄ → NaPO₃ + H₂O
+
+244
+CaHPO₄ + 2HCl → CaCl₂ + H₃PO₄
+CaHPO₄ + Ca(OH)₂ → Ca₃(PO₄)₂↓ + 2H₂O
+CaHPO₄ → Ca₂P₂O₇ + H₂O
+
+245
+Na₂SiO₃ + 2HCl → 2NaCl + H₂SiO₃↓
+Na₂SiO₃ + CO₂ + H₂O → Na₂CO₃ + H₂SiO₃↓
+Na₂SiO₃ + CaCl₂ → CaSiO₃↓ + 2NaCl
+
+246
+K₂SiO₃ + 2HCl → 2KCl + H₂SiO₃↓
+K₂SiO₃ + CO₂ + H₂O → K₂CO₃ + H₂SiO₃↓
+K₂SiO₃ + BaCl₂ → BaSiO₃↓ + 2KCl
+
+247
+CaSiO₃ + 4HF → CaF₂ + SiF₄↑ + 2H₂O
+CaSiO₃ + 2HCl → CaCl₂ + H₂SiO₃↓
+CaSiO₃ + CO₂ → CaCO₃ + SiO₂
+
+248
+CH₃COONa + NaOH → CH₄↑ + Na₂CO₃
+2CH₃COONa + H₂SO₄ → 2CH₃COOH + Na₂SO₄
+CH₃COONa + HCl → CH₃COOH + NaCl
+
+249
+CH₃COOK + NaOH → CH₄↑ + Na₂CO₃ + KOH
+2CH₃COOK + H₂SO₄ → 2CH₃COOH + K₂SO₄
+CH₃COOK + HCl → CH₃COOH + KCl
+
+250
+(CH₃COO)₂Ca + 2HCl → 2CH₃COOH + CaCl₂
+(CH₃COO)₂Ca + Na₂CO₃ → CaCO₃↓ + 2CH₃COONa
+(CH₃COO)₂Ca → CH₃COCH₃ + CaCO₃
+
+251
+2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂↑ + 8H₂O
+2KMnO₄ + 5H₂O₂ + 3H₂SO₄ → 2MnSO₄ + K₂SO₄ + 5O₂↑ + 8H₂O
+2KMnO₄ → K₂MnO₄ + MnO₂ + O₂↑
+
+252
+K₂MnO₄ + 2H₂O → 2KMnO₄ + H₂↑ + 2KOH
+3K₂MnO₄ + 2H₂O → 2KMnO₄ + MnO₂ + 4KOH
+K₂MnO₄ + Cl₂ → 2KCl + MnO₂ + O₂
+
+253
+MnCl₂ + 2NaOH → Mn(OH)₂↓ + 2NaCl
+MnCl₂ + (NH₄)₂S → MnS↓ + 2NH₄Cl
+MnCl₂ + F₂ → MnF₂ + Cl₂
+
+254
+K₂Cr₂O₇ + 14HCl → 2KCl + 2CrCl₃ + 3Cl₂↑ + 7H₂O
+K₂Cr₂O₇ + 3SO₂ + H₂SO₄ → K₂SO₄ + Cr₂(SO₄)₃ + H₂O
+K₂Cr₂O₇ + 4H₂O₂ + H₂SO₄ → 2CrO₅ + K₂SO₄ + 5H₂O
+
+255
+K₂CrO₄ + 2HCl → K₂Cr₂O₇ + 2KCl + H₂O
+K₂CrO₄ + BaCl₂ → BaCrO₄↓ + 2KCl
+K₂CrO₄ + Pb(NO₃)₂ → PbCrO₄↓ + 2KNO₃
+
+256
+Na₂CrO₄ + 2HCl → Na₂Cr₂O₇ + 2NaCl + H₂O
+Na₂CrO₄ + BaCl₂ → BaCrO₄↓ + 2NaCl
+Na₂CrO₄ + AgNO₃ → Ag₂CrO₄↓ + 2NaNO₃
+
+257
+CrCl₃ + 3NaOH → Cr(OH)₃↓ + 3NaCl
+CrCl₃ + 3AgNO₃ → 3AgCl↓ + Cr(NO₃)₃
+2CrCl₃ + 3Zn → 2Cr + 3ZnCl₂
+
+258
+Cr₂(SO₄)₃ + 6NaOH → 2Cr(OH)₃↓ + 3Na₂SO₄
+Cr₂(SO₄)₃ + 3BaCl₂ → 3BaSO₄↓ + 2CrCl₃
+Cr₂(SO₄)₃ + 3Na₂S + 6H₂O → 2Cr(OH)₃↓ + 3H₂S↑ + 3Na₂SO₄
+
+259
+KClO₃ + 6HCl → KCl + 3Cl₂↑ + 3H₂O
+2KClO₃ → 2KCl + 3O₂↑
+4KClO₃ → 3KClO₄ + KCl
+
+260
+Ca(ClO)₂ + 4HCl → CaCl₂ + 2Cl₂↑ + 2H₂O
+Ca(ClO)₂ + CO₂ + H₂O → CaCO₃↓ + 2HClO
+Ca(ClO)₂ → CaCl₂ + O₂↑
+
+261
+NaClO + 2HCl → NaCl + Cl₂↑ + H₂O
+3NaClO → 2NaCl + NaClO₃
+NaClO + H₂O₂ → NaCl + O₂↑ + H₂O
+
+262
+KBrO₃ + 6HCl → KCl + 3Br₂ + 3H₂O + 3Cl₂
+5KBrO₃ + 3H₂SO₃ → 3K₂SO₄ + 3H₂SO₄ + Br₂
+KBrO₃ → KBr + 3O₂↑
+
+263
+KIO₃ + 6HCl → KCl + 3I₂ + 3H₂O + 3Cl₂
+5KIO₃ + 3H₂SO₃ → 3K₂SO₄ + 3H₂SO₄ + I₂
+KIO₃ → KI + 3O₂↑
+
+264
+(NH₄)₂SO₄ + 2NaOH → Na₂SO₄ + 2NH₃↑ + 2H₂O
+(NH₄)₂SO₄ + BaCl₂ → BaSO₄↓ + 2NH₄Cl
+(NH₄)₂SO₄ → NH₃↑ + NH₄HSO₄
+
+265
+NH₄Cl + NaOH → NaCl + NH₃↑ + H₂O
+NH₄Cl → NH₃↑ + HCl↑
+NH₄Cl + AgNO₃ → AgCl↓ + NH₄NO₃
+
+266
+NH₄HCO₃ + NaOH → NaHCO₃ + NH₃↑ + H₂O
+NH₄HCO₃ → NH₃↑ + CO₂↑ + H₂O
+NH₄HCO₃ + HCl → NH₄Cl + CO₂↑ + H₂O
+
+267
+(NH₄)₂HPO₄ + 2NaOH → Na₂HPO₄ + 2NH₃↑ + 2H₂O
+(NH₄)₂HPO₄ + 3AgNO₃ → Ag₃PO₄↓ + 2NH₄NO₃ + HNO₃
+(NH₄)₂HPO₄ → 2NH₃↑ + H₃PO₄
+
+268
+Na₂SO₃ + 2HCl → 2NaCl + SO₂↑ + H₂O
+Na₂SO₃ + S → Na₂S₂O₃
+2Na₂SO₃ + O₂ → 2Na₂SO₄
+
+269
+K₂SO₃ + 2HCl → 2KCl + SO₂↑ + H₂O
+K₂SO₃ + I₂ + H₂O → K₂SO₄ + 2HI
+K₂SO₃ + Br₂ + H₂O → K₂SO₄ + 2HBr
+
+270
+CaSO₃ + 2HCl → CaCl₂ + SO₂↑ + H₂O
+CaSO₃ + O₂ → CaSO₄
+CaSO₃ → CaO + SO₂↑
+
+271
+Na₂S₂O₃ + 2HCl → 2NaCl + S↓ + SO₂↑ + H₂O
+Na₂S₂O₃ + I₂ → 2NaI + Na₂S₄O₆
+Na₂S₂O₃ + 4Cl₂ + 5H₂O → 2NaHSO₄ + 8HCl
+
+272
+Ca(ClO₃)₂ + 2HCl → CaCl₂ + 2ClO₂↑ + ½O₂↑ + H₂O
+Ca(ClO₃)₂ → CaCl₂ + 3O₂↑
+Ca(ClO₃)₂ + 5C → CaCl₂ + 5CO
+
+273
+Mg(ClO₄)₂ + 2NaOH → Mg(OH)₂↓ + 2NaClO₄
+Mg(ClO₄)₂ → MgCl₂ + 4O₂↑
+Mg(ClO₄)₂ + 2HCl → MgCl₂ + 2HClO₄
+
+274
+K₃Fe(CN)₆ + 3AgNO₃ → Ag₃Fe(CN)₆↓ + 3KNO₃
+K₃Fe(CN)₆ + 3Zn → 3ZnFe(CN)₆ + 3K
+K₃Fe(CN)₆ + FeCl₂ → KFeFe(CN)₆↓ + 2KCl
+
+275
+K₄Fe(CN)₆ + 4AgNO₃ → Ag₄Fe(CN)₆↓ + 4KNO₃
+K₄Fe(CN)₆ + 3ZnSO₄ → K₂Zn₃Fe(CN)₆₂↓ + K₂SO₄
+K₄Fe(CN)₆ + Cl₂ → 2K₃Fe(CN)₆ + 2KCl
+
+276
+Ag(NH₃)₂Cl + 2HNO₃ → AgCl↓ + 2NH₄NO₃
+Ag(NH₃)₂Cl + KI → AgI↓ + 2NH₃ + KCl
+Ag(NH₃)₂Cl + HCHO → 2Ag↓ + HCOONH₄ + 2NH₃ + HCl
+
+277
+NaAl(OH)₄ + 4HCl → NaCl + AlCl₃ + 4H₂O
+NaAl(OH)₄ + CO₂ → Al(OH)₃↓ + NaHCO₃
+NaAl(OH)₄ + NH₄Cl → Al(OH)₃↓ + NaCl + NH₃↑ + H₂O
+
+278
+KZn(OH)₄ + 4HCl → 4H₂O + KCl + ZnCl₂
+KZn(OH)₄ + CO₂ → Zn(OH)₂↓ + KHCO₃
+KZn(OH)₄ + H₂S → ZnS↓ + 2H₂O + 2KOH
+
+279
+Ca(H₂PO₄)₂ + 2Ca(OH)₂ → Ca₃(PO₄)₂↓ + 4H₂O
+Ca(H₂PO₄)₂ + H₂SO₄ → 2H₃PO₄ + CaSO₄↓
+Ca(H₂PO₄)₂ → Ca(PO₃)₂ + 2H₂O
+
+280
+MgNH₄PO₄ + HCl → MgCl₂ + NH₄Cl + H₃PO₄
+MgNH₄PO₄ + 2NaOH → Mg(OH)₂↓ + NH₃↑ + Na₂HPO₄ + H₂O
+MgNH₄PO₄ → Mg₂P₂O₇ + 2NH₃↑ + H₂O
+
+281
+C₂H₆ + 7O₂ → 2CO₂ + 3H₂O
+C₂H₆ + Cl₂ → C₂H₅Cl + HCl
+C₂H₆ → C₂H₄ + H₂
+
+282
+C₃H₈ + 5O₂ → 3CO₂ + 4H₂O
+C₃H₈ + Cl₂ → C₃H₇Cl + HCl
+C₃H₈ → C₃H₆ + H₂
+
+283
+C₄H₁₀ + 13O₂ → 4CO₂ + 5H₂O
+C₄H₁₀ + Cl₂ → C₄H₉Cl + HCl
+C₄H₁₀ → C₂H₄ + C₂H₆
+
+284
+C₂H₄ + Br₂ → C₂H₄Br₂
+C₂H₄ + H₂O → C₂H₅OH
+C₂H₄ + 3O₂ → 2CO₂ + 2H₂O
+
+285
+C₃H₆ + Br₂ → C₃H₆Br₂
+C₃H₆ + H₂ → C₃H₈
+2C₃H₆ + 9O₂ → 6CO₂ + 6H₂O
+
+286
+C₄H₈ + Br₂ → C₄H₈Br₂
+C₄H₈ + H₂O → C₄H₉OH
+C₄H₈ + 6O₂ → 4CO₂ + 4H₂O
+
+287
+C₂H₂ + 2Br₂ → C₂H₂Br₄
+C₂H₂ + H₂O → CH₃CHO
+2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O
+
+288
+C₃H₄ + 2Br₂ → C₃H₄Br₄
+C₃H₄ + 2H₂ → C₃H₈
+C₃H₄ + 4O₂ → 3CO₂ + 2H₂O
+
+289
+C₆H₆ + Br₂ → C₆H₅Br + HBr
+C₆H₆ + 3H₂ → C₆H₁₂
+2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O
+
+290
+2CH₃OH + O₂ → 2HCHO + 2H₂O
+CH₃OH + Na → CH₃ONa + ½H₂↑
+CH₃OH + HCOOH → HCOOCH₃ + H₂O
+
+291
+C₂H₅OH + O₂ → CH₃CHO + H₂O
+C₂H₅OH + Na → C₂H₅ONa + ½H₂↑
+C₂H₅OH + HBr → C₂H₅Br + H₂O
+
+292
+C₃H₇OH + O₂ → C₂H₅CHO + H₂O
+C₃H₇OH + Na → C₃H₇ONa + ½H₂↑
+C₃H₇OH + HCl → C₃H₇Cl + H₂O
+
+293
+C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+C₆H₅OH + 3Br₂ → C₆H₂Br₃OH↓ + 3HBr
+C₆H₅OH + HNO₃ → C₆H₂(NO₂)₃OH + 3H₂O
+
+294
+HCHO + 2Ag₂O → 4Ag↓ + CO₂ + H₂O
+HCHO + H₂ → CH₃OH
+HCHO + O₂ → CO₂ + H₂O
+
+295
+CH₃CHO + 2Ag₂O → 4Ag↓ + CH₃COOH + H₂O
+CH₃CHO + H₂ → C₂H₅OH
+2CH₃CHO + O₂ → 2CH₃COOH
+
+296
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O
+C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂↑
+C₆H₁₂O₆ + 2Ag(NH₃)₂OH → 2Ag↓ + C₆H₁₁O₇NH₄ + 3NH₃ + H₂O
+
+297
+C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆
+C₁₂H₂₂O₁₁ + 12O₂ → 12CO₂ + 11H₂O
+C₁₂H₂₂O₁₁ + H₂SO₄(конц.) → 12C + 11H₂O + SO₂↑
+
+298
+(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆
+(C₆H₁₀O₅)ₙ + 6nO₂ → 6nCO₂ + 5nH₂O
+(C₆H₁₀O₅)ₙ + nHNO₃ → C₆H₇O₂(ONO₂)₃ₙ + nH₂O
+
+299
+CH₃NH₂ + HCl → CH₃NH₃Cl
+CH₃NH₂ + HNO₂ → CH₃OH + N₂↑ + H₂O
+2CH₃NH₂ + 3O₂ → 2CO₂ + N₂ + 6H₂O
+
+300
+C₆H₅NH₂ + HCl → C₆H₅NH₃Cl
+C₆H₅NH₂ + Br₂ + H₂O → C₆H₂Br₃NH₂↓ + 3HBr
+C₆H₅NH₂ + (CH₃CO)₂O → C₆H₅NHCOCH₃ + CH₃COOH

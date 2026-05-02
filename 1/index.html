@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тренажёр классификации веществ</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Химия</p>
+        <h1>Тренажёр классификации веществ</h1>
+      </div>
+      <div class="topbar-actions">
+        <div class="background-picker">
+          <button id="backgroundToggle" class="background-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="backgroundMenu" title="Сменить фон">
+            <span class="palette-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span>фон</span>
+          </button>
+          <div id="backgroundMenu" class="background-menu is-hidden" role="menu" aria-label="Выбор фона">
+            <button class="background-swatch" type="button" data-bg="#e8f5ff" style="--swatch: #e8f5ff" aria-label="Светло-голубой фон"></button>
+            <button class="background-swatch" type="button" data-bg="#edf8eb" style="--swatch: #edf8eb" aria-label="Светло-зелёный фон"></button>
+            <button class="background-swatch" type="button" data-bg="#ffffff" style="--swatch: #ffffff" aria-label="Белый фон"></button>
+            <button class="background-swatch" type="button" data-bg="#fff0f5" style="--swatch: #fff0f5" aria-label="Светло-розовый фон"></button>
+            <button class="background-swatch" type="button" data-bg="#fff9d9" style="--swatch: #fff9d9" aria-label="Светло-жёлтый фон"></button>
+          </div>
+        </div>
+        <span id="progressBadge" class="badge">0 / 0</span>
+        <button id="nextTaskTop" class="icon-button" type="button" title="Новое задание" aria-label="Новое задание">↻</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="task-shell" aria-live="polite">
+        <div id="loadingState" class="loading">Загрузка данных...</div>
+
+        <article id="trainer" class="trainer is-hidden">
+          <div class="formula-zone">
+            <div class="formula-layout">
+              <div class="formula-copy">
+                <p class="formula-label">Формула молекулы вещества</p>
+                <div id="formulaView" class="formula" aria-label="Формула"></div>
+              </div>
+              <figure class="model-card">
+                <div id="modelView" class="model-view" role="img" aria-label="3D-модель вещества"></div>
+                <figcaption id="modelCaption">3D-модель</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <section class="step" id="kindStep">
+            <div class="step-head">
+              <h2>Это вещество:</h2>
+              <span id="kindStatus" class="status-pill"></span>
+            </div>
+            <div class="choice-row" role="group" aria-label="Выбор простого или сложного вещества">
+              <button class="choice-button" type="button" data-kind="simple">Простое</button>
+              <button class="choice-button" type="button" data-kind="complex">Сложное</button>
+            </div>
+          </section>
+
+          <section id="classStep" class="step is-hidden">
+            <div class="step-head">
+              <h2>Класс вещества</h2>
+              <span id="classStatus" class="status-pill"></span>
+            </div>
+            <div class="class-grid" role="group" aria-label="Выбор класса сложного вещества">
+              <button class="choice-button" type="button" data-class="acid">Кислота</button>
+              <button class="choice-button" type="button" data-class="base">Основание</button>
+              <button class="choice-button" type="button" data-class="salt">Соль</button>
+              <button class="choice-button" type="button" data-class="binary">Бинарное соединение</button>
+            </div>
+          </section>
+
+          <form id="answerForm" class="step answer-form is-hidden" novalidate>
+            <div id="valenceStep" class="valence-block is-hidden">
+              <div class="step-head">
+                <h2>Валентность элементов</h2>
+                <span id="valenceStatus" class="status-pill"></span>
+              </div>
+              <div id="valenceInputs" class="valence-grid"></div>
+            </div>
+
+            <label class="name-field">
+              <span>Наименование по номенклатуре</span>
+              <input id="nameInput" type="text" autocomplete="off" spellcheck="true" placeholder="Например: сульфат натрия">
+            </label>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">Проверить</button>
+              <button id="nextTask" class="secondary-button" type="button">Новое задание</button>
+            </div>
+          </form>
+        </article>
+      </section>
+
+      <aside class="result-panel">
+        <div class="result-head">
+          <p class="eyebrow">Ответ</p>
+          <h2 id="resultTitle">Ожидается выбор</h2>
+        </div>
+        <div id="resultBody" class="result-body">
+          <p>Сначала определите, простое это вещество или сложное.</p>
+        </div>
+      </aside>
+    </main>
+
+    <section id="referenceSection" class="reference-section is-hidden">
+      <div class="reference-head">
+        <div>
+          <p class="eyebrow">Справка</p>
+          <h2 id="referenceTitle">Физические и химические свойства</h2>
+        </div>
+      </div>
+      <div class="reference-grid">
+        <article class="reference-half" data-reference="physical">
+          <h3>Физические свойства</h3>
+          <ul id="physicalList"></ul>
+        </article>
+        <article class="reference-half" data-reference="chemical">
+          <h3>Химические свойства</h3>
+          <ul id="chemicalList"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="videoSection" class="video-section is-hidden">
+      <div>
+        <p class="eyebrow">Видео материал по этому заданию</p>
+        <h2>Видео по свойствам вещества</h2>
+      </div>
+      <div class="video-groups">
+        <div class="video-group">
+          <span>Физические свойства</span>
+          <div class="video-actions">
+            <a id="youtubeLink" class="video-link" href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a id="rutubeLink" class="video-link" href="#" target="_blank" rel="noopener noreferrer">RuTube</a>
+          </div>
+        </div>
+        <div class="video-group">
+          <span>Химические свойства</span>
+          <div class="video-actions">
+            <a id="chemicalYoutubeLink" class="video-link" href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a id="chemicalRutubeLink" class="video-link" href="#" target="_blank" rel="noopener noreferrer">RuTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

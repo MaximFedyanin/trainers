@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Translation Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__left">
+        <button class="mode-switch-button" id="switchModeButton" type="button">
+          switch to RU-EN
+        </button>
+        <div class="topbar__greeting" id="greeting">Good morning, learner</div>
+      </div>
+      <div class="topbar__item">
+        <span id="directionLabel">EN-RU translator</span> level <span id="rankLabel">A1 First Steps</span>
+      </div>
+      <div class="topbar__item">
+        <span id="correctAnswers">0</span> <span id="correctLabel">EN-RU correct answers</span>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="home-view is-active" id="homeView" aria-label="Home">
+        <div class="home-actions">
+          <button class="primary-start" id="startButton" type="button">
+            translation simulator
+          </button>
+          <button class="primary-start primary-start--reverse" id="reverseStartButton" type="button">
+            reverse translation simulator
+          </button>
+          <button class="primary-start primary-start--archive" id="archiveStartButton" type="button">
+            saved tasks ⭐
+          </button>
+        </div>
+      </section>
+
+      <section class="simulator-view" id="simulatorView" aria-label="Translation simulator">
+        <div class="simulator-layout">
+          <section class="task-panel" aria-live="polite">
+            <div class="task-meta">
+              <span id="taskLevel">A1</span>
+              <span id="taskKind">phrase</span>
+              <span id="taskClock">00:00</span>
+            </div>
+
+            <div class="task-text" id="taskText"></div>
+
+            <form class="answer-form" id="answerForm">
+              <div class="answer-inputs" id="answerInputs">
+                <div class="answer-attempt">
+                  <label class="visually-hidden" id="answerLabel" for="answerInput">Russian translation</label>
+                  <textarea
+                    id="answerInput"
+                    class="answer-attempt__field"
+                    rows="5"
+                    autocomplete="off"
+                    spellcheck="true"
+                    placeholder="Ваш перевод на русский"
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="action-row">
+                <button class="action-button action-button--main" id="submitButton" type="submit">
+                  submit
+                </button>
+                <button class="action-button" id="answerButton" type="button">
+                  see the answer
+                </button>
+                <button class="action-button" id="theoryButton" type="button">
+                  theoretical rulls
+                </button>
+                <button class="action-button" id="saveTaskButton" type="button">
+                  save the task ⭐
+                </button>
+                <button class="action-button" id="variantButton" type="button">
+                  submit one more variant
+                </button>
+                <button class="action-button action-button--next" id="nextButton" type="button">
+                  next
+                </button>
+              </div>
+            </form>
+
+            <div class="result-panel" id="resultPanel" hidden></div>
+          </section>
+
+          <aside class="theory-panel" id="theoryPanel" hidden>
+            <div class="theory-panel__head">
+              <span>Theory</span>
+              <button class="close-button" id="closeTheoryButton" type="button" aria-label="Close theory">
+                x
+              </button>
+            </div>
+            <div class="theory-panel__body" id="theoryBody"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="archive-view" id="archiveView" aria-label="Saved tasks">
+        <div class="archive-shell">
+          <div class="archive-head">
+            <div>
+              <h1>Saved tasks ⭐</h1>
+              <p id="savedUsage">0 / 30 saved slots used</p>
+            </div>
+            <button class="action-button" id="archiveBackButton" type="button">back</button>
+          </div>
+          <div class="archive-actions">
+            <button class="action-button action-button--main" id="archiveUpgradeButton" type="button">
+              add more saved slots
+            </button>
+          </div>
+          <div class="saved-list" id="savedTasksList"></div>
+        </div>
+      </section>
+
+      <section class="billing-view" id="billingView" aria-label="Saved task storage payment">
+        <div class="billing-shell">
+          <button class="action-button" id="billingBackButton" type="button">back</button>
+          <h1>Saved task storage</h1>
+          <p>
+            Choose a package before moving to online bank card payment. The payment provider
+            redirect is the next integration point.
+          </p>
+          <div class="billing-packages">
+            <button class="package-card" id="buySmallPackageButton" type="button">
+              <span>+100 additions</span>
+              <strong>49 ₽</strong>
+            </button>
+            <button class="package-card" id="buyLargePackageButton" type="button">
+              <span>+1000 additions</span>
+              <strong>99 ₽</strong>
+            </button>
+          </div>
+          <div class="checkout-note" id="checkoutNote" hidden></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="name-dialog" id="nameDialog" role="dialog" aria-modal="true" aria-labelledby="nameTitle" hidden>
+      <form class="name-dialog__box" id="nameForm">
+        <h1 id="nameTitle">Registration</h1>
+        <label for="nameInput">Your name</label>
+        <input id="nameInput" type="text" maxlength="40" autocomplete="given-name" required />
+        <button class="action-button action-button--main" type="submit">continue</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

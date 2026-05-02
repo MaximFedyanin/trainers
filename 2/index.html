@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тренажёр по планиметрии</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="tasks.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="trainer" aria-labelledby="page-title">
+        <header class="trainer__header">
+          <div>
+            <p class="eyebrow">онлайн-тренажёр</p>
+            <h1 id="page-title">Задача по планиметрии</h1>
+          </div>
+        </header>
+
+        <div class="task-wrap">
+          <p class="task-stats" id="task-stats" aria-live="polite"></p>
+
+          <article class="task-card" aria-live="polite">
+            <div class="task-card__top">
+              <p class="task-kind" id="task-kind"></p>
+              <button class="text-toggle" id="diagram-toggle" type="button" aria-expanded="false">
+                показать чертёж
+              </button>
+            </div>
+
+            <p class="task-text" id="task-text"></p>
+
+            <div class="diagram" id="diagram" hidden></div>
+
+            <form class="answer-form" id="answer-form" autocomplete="off">
+              <label class="answer-label" for="answer-input">Введите ответ</label>
+              <p class="answer-hint" id="answer-hint"></p>
+              <div class="answer-row">
+                <input
+                  id="answer-input"
+                  class="answer-input"
+                  name="answer"
+                  type="text"
+                  inputmode="decimal"
+                  placeholder="____"
+                  aria-describedby="answer-hint answer-status"
+                >
+                <button class="button button--primary" id="check-answer" type="submit">Проверить</button>
+              </div>
+              <p class="answer-status" id="answer-status" aria-live="polite"></p>
+            </form>
+
+            <div class="task-actions">
+              <button class="button" id="reference-info" type="button">Справочная информация</button>
+              <button class="button" id="show-solution" type="button">Показать решение</button>
+              <button class="button" id="same-task" type="button">Такая же задача с другими числами</button>
+              <button class="button" id="previous-task" type="button" disabled>Предыдущая задача</button>
+              <button class="button" id="next-task" type="button">Следующая задача</button>
+            </div>
+
+            <section class="solution" id="solution" hidden>
+              <p class="solution__title" id="solution-title"></p>
+              <div class="solution__body" id="solution-body"></div>
+              <p class="solution__answer" id="solution-answer"></p>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="reference-modal" id="reference-modal" hidden>
+      <section
+        class="reference-modal__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="reference-title"
+      >
+        <div class="reference-modal__top">
+          <p class="reference-modal__title" id="reference-title"></p>
+          <button class="reference-modal__close" id="reference-close" type="button" aria-label="Закрыть справку">
+            ×
+          </button>
+        </div>
+        <div class="reference-modal__diagram" id="reference-diagram"></div>
+        <div class="reference-modal__body" id="reference-body"></div>
+      </section>
+    </div>
+  </body>
+</html>

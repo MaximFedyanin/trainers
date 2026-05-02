@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Generate Review Video</title>
+</head>
+<body>
+  <canvas id="canvas" width="1280" height="720"></canvas>
+  <script>
+    const WIDTH = 1280;
+    const HEIGHT = 720;
+    const FPS = 30;
+    const DURATION = 8;
+    const FRAMES = FPS * DURATION;
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+
+    function drawFrame(frame) {
+      const t = frame / FPS;
+      const colors = ["#c8c8c8", "#c8c800", "#00c8c8", "#00c800", "#c800c8", "#c80000", "#0000c8"];
+      const barWidth = WIDTH / colors.length;
+
+      ctx.fillStyle = "#101010";
+      ctx.fillRect(0, 0, WIDTH, HEIGHT);
+
+      colors.forEach((color, index) => {
+        ctx.fillStyle = color;
+        ctx.fillRect(index * barWidth, 0, barWidth + 1, HEIGHT * 0.66);
+      });
+
+      const bottomColors = ["#00214d", "#ffffff", "#32004d", "#000000", "#004d22", "#1d1d1d", "#e8e8e8", "#151515"];
+      const smallWidth = WIDTH / bottomColors.length;
+      bottomColors.forEach((color, index) => {
+        ctx.fillStyle = color;
+        ctx.fillRect(index * smallWidth, HEIGHT * 0.66, smallWidth + 1, HEIGHT * 0.19);
+      });
+
+      const pulse = Math.round(80 + 70 * Math.sin(t * Math.PI * 2));
+      ctx.fillStyle = `rgb(${pulse}, ${pulse}, ${pulse})`;
+      ctx.fillRect(0, HEIGHT * 0.85, WIDTH, HEIGHT * 0.15);
+
+      ctx.strokeStyle = "rgba(255,255,255,0.82)";
+      ctx.lineWidth = 3;
+      for (let x = 0; x <= WIDTH; x += 80) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, HEIGHT);
+        ctx.stroke();
+      }
+      for (let y = 0; y <= HEIGHT; y += 80) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(WIDTH, y);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "rgba(0,0,0,0.72)";
+      ctx.fillRect(410, 285, 460, 150);
+      ctx.fillStyle = "#fff";
+      ctx.font = "700 54px Arial";
+      ctx.textAlign = "center";
+      ctx.fillText("COLOR TEST", WIDTH / 2, 350);
+      ctx.font = "32px Arial";
+      ctx.fillText(`8 seconds · frame ${String(frame + 1).padStart(3, "0")}/${FRAMES}`, WIDTH / 2, 398);
+    }
+
+    function createGlassSound(audioContext, destination, startTime) {
+      const sampleRate = audioContext.sampleRate;
+      const duration = 1.35;
+      const buffer = audioContext.createBuffer(1, Math.ceil(sampleRate * duration), sampleRate);
+      const data = buffer.getChannelData(0);
+
+      for (let i = 0; i < data.length; i += 1) {
+        const t = i / sampleRate;
+        const envelope = Math.exp(-t * 4.8);
+        const crackle = Math.random() * 2 - 1;
+        const shard = Math.sin(2 * Math.PI * (2100 + Math.random() * 1800) * t);
+        data[i] = (crackle * 0.65 + shard * 0.35) * envelope * 0.42;
+      }
+
+      const source = audioContext.createBufferSource();
+      source.buffer = buffer;
+      const filter = audioContext.createBiquadFilter();
+      filter.type = "highpass";
+      filter.frequency.value = 950;
+      const gain = audioContext.createGain();
+      gain.gain.setValueAtTime(0.95, startTime);
+      gain.gain.exponentialRampToValueAtTime(0.03, startTime + duration);
+      source.connect(filter);
+      filter.connect(gain);
+      gain.connect(destination);
+      source.start(startTime);
+    }
+
+    async function createAudioTrack() {
+      const audioContext = new AudioContext({ sampleRate: 48000 });
+      const destination = audioContext.createMediaStreamDestination();
+      const response = await fetch("../assets/review-voice.wav");
+      const voiceData = await response.arrayBuffer();
+      const voiceBuffer = await audioContext.decodeAudioData(voiceData);
+      const voice = audioContext.createBufferSource();
+      const voiceGain = audioContext.createGain();
+      voice.buffer = voiceBuffer;
+      voiceGain.gain.value = 0.92;
+      voice.connect(voiceGain);
+      voiceGain.connect(destination);
+      voice.start(audioContext.currentTime + 0.45);
+      createGlassSound(audioContext, destination, audioContext.currentTime + 5.15);
+      return destination.stream.getAudioTracks()[0];
+    }
+
+    async function generate() {
+      drawFrame(0);
+      const stream = canvas.captureStream(FPS);
+      const audioTrack = await createAudioTrack();
+      stream.addTrack(audioTrack);
+
+      const chunks = [];
+      const mimeType = MediaRecorder.isTypeSupported("video/webm;codecs=vp9,opus")
+        ? "video/webm;codecs=vp9,opus"
+        : "video/webm";
+      const recorder = new MediaRecorder(stream, { mimeType, videoBitsPerSecond: 2200000, audioBitsPerSecond: 128000 });
+      recorder.ondataavailable = (event) => {
+        if (event.data.size) chunks.push(event.data);
+      };
+      recorder.onstop = () => {
+        const blob = new Blob(chunks, { type: "video/webm" });
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.download = "video-review-8s.webm";
+        document.body.append(anchor);
+        anchor.click();
+        document.title = "done";
+      };
+
+      recorder.start();
+      let frame = 0;
+      const timer = setInterval(() => {
+        drawFrame(frame);
+        frame += 1;
+        if (frame >= FRAMES) {
+          clearInterval(timer);
+          recorder.stop();
+          stream.getTracks().forEach((track) => track.stop());
+        }
+      }, 1000 / FPS);
+    }
+
+    generate().catch((error) => {
+      document.body.textContent = error.stack || String(error);
+      document.title = "error";
+    });
+  </script>
+</body>
+</html>
